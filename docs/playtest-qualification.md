@@ -1,4 +1,4 @@
-# Hexerei Dynamic Trees: playtest qualification inventory (authoring only)
+# Dynamic Trees for Hexerei — playtest qualification inventory (authoring only)
 
 **Status:** Source inventory and unrun regression-test addition, not qualification evidence. Build 69 is a *pack candidate reference*, not permission to run this repository's checks or proof that its staged jar matches this checkout. No tests, builds, GameTests, pack runtime, or player sessions were executed for this document. Before claiming shipped behavior, compare the candidate's staged jar and its provenance against this source and rerun the authorized gates on that exact candidate.
 
